@@ -1,0 +1,83 @@
+{
+  "schema": "bipu-ori-professor-profile/v0",
+  "handle": "Suntzoogway",
+  "slug": "suntzoogway",
+  "repo": "professor-ori-suntzoogway",
+  "source": "open-research-institute-discord-public-mirror",
+  "source_archive": "https://github.com/leo-guinan/ori-discord-beamline-baseline/blob/main/data/public/content/archive.json",
+  "privacy_boundary": "Pseudonymous Discord handle and aggregate activity only; numeric Discord user IDs and raw message text excluded from this repo.",
+  "message_count": 154,
+  "active_days": 45,
+  "first_seen": "2025-02-28T17:38:44.515000+00:00",
+  "last_seen": "2026-04-03T20:19:53.314000+00:00",
+  "top_channels": [
+    {
+      "channel": "⛩️suntzoogways-log",
+      "messages": 80
+    },
+    {
+      "channel": "general",
+      "messages": 22
+    },
+    {
+      "channel": "✨pitch-jam✨",
+      "messages": 13
+    },
+    {
+      "channel": "metasyns-log",
+      "messages": 9
+    },
+    {
+      "channel": "✍️walter-log",
+      "messages": 8
+    },
+    {
+      "channel": "✡️⛩️samsenchal-log",
+      "messages": 5
+    },
+    {
+      "channel": "✍️defenders-log",
+      "messages": 5
+    },
+    {
+      "channel": "⭕tardigrade-log",
+      "messages": 4
+    }
+  ],
+  "frequent_mentions": [
+    {
+      "handle": "Defender",
+      "count": 65
+    },
+    {
+      "handle": "sasenchal",
+      "count": 12
+    },
+    {
+      "handle": "unknown_user_4da81f082a",
+      "count": 8
+    },
+    {
+      "handle": "Metasyn",
+      "count": 5
+    },
+    {
+      "handle": "Walter",
+      "count": 5
+    },
+    {
+      "handle": "Tim",
+      "count": 5
+    },
+    {
+      "handle": "patcon",
+      "count": 3
+    },
+    {
+      "handle": "Shadow_Rebbe",
+      "count": 3
+    }
+  ],
+  "professor_gate": "https://chat.hitchhikersguidetothefuture.com/from/suntzoogway?source=ori-discord&campaign=first-month",
+  "generated_at": "2026-07-16T20:21:45.525844+00:00"
+}
